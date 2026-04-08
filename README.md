@@ -8,7 +8,7 @@ Ce projet est une solution de **Business Intelligence (BI)** haute performance c
 ---
 
 ## 📸 Aperçu de l'Interface
-*(Insère tes captures d'écran ici pour un rendu professionnel)*
+
 
 ![Dashboard Main View](Lien_vers_ta_capture_1)
 *Figure 1 : Vue d'ensemble des indicateurs clés et graphiques de performance.*
@@ -53,7 +53,12 @@ Ce projet est une solution de **Business Intelligence (BI)** haute performance c
 * Un environnement virtuel (recommandé)
 
 ### Étapes d'installation
-1. **Cloner le dépôt (Dépôt Privé)** :
-   ```bash
-   git clone [https://github.com/TON_PSEUDO/NOM_DU_PROJET.git](https://github.com/TON_PSEUDO/NOM_DU_PROJET.git)
-   cd NOM_DU_PROJET
+1. **Cloner le dépôt**: https://github.com/Ibrah-git/Projet_IA_Sales_Intelligence
+2. **Configurer l'environnement**:
+   python -m venv venv
+# Activation (Windows)
+.\venv\Scripts\activate
+# Activation (Mac/Linux)
+source venv/bin/activate
+3. **Installer les dépendances**: pip install -r requirements.txt
+   
