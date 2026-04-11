@@ -297,7 +297,7 @@ st.markdown(
         <h3 style='color: #0F172A; margin-bottom: 5px;'>🚀 IA Sales Intelligence System</h3>
         <p style='color: #64748B; font-size: 1rem; margin-bottom: 15px;'>
             Conçu et développé par <strong>Ibrahim Traore</strong><br>
-            <span style='font-size: 0.9rem;'>Étudiant en IA & Data Science — Applied Institute of AI (AI2)</span>
+            <span style='font-size: 0.9rem;'>Étudiant en IA & Data Science — Applied Institute of AI </span>
         </p>
         <div style='display: flex; justify-content: center; gap: 30px; margin-bottom: 15px;'>
             <a href='https://mail.google.com/mail/?view=cm&fs=1&to=ibrahimmahamdoutraore122@gmail.com' target='_blank' style='text-decoration: none; color: #EA4335; font-weight: bold;'>📧 Gmail</a>
