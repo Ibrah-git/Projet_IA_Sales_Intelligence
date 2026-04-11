@@ -1,64 +1,52 @@
-# 📊 Sales Intelligence & Big Data Analytics Dashboard
+# 🎯 IA Sales Intelligence Pro
+> **Transformer les données SQL en décisions stratégiques grâce au Pilotage Augmenté.**
 
-## 🌟 Aperçu du Projet
-Ce projet est une solution de **Business Intelligence (BI)** haute performance capable de traiter et d'analyser plus de **700 000+ transactions** en temps réel. L'objectif est de transformer des données brutes stockées en base SQL en insights stratégiques exploitables pour la prise de décision.
+![Streamlit](https://img.shields.io/badge/Framework-Streamlit-FF4B4B?style=for-the-badge&logo=Streamlit)
+![Python](https://img.shields.io/badge/Language-Python-3776AB?style=for-the-badge&logo=Python)
+![SQL](https://img.shields.io/badge/Database-SQLite/SQL-003B57?style=for-the-badge&logo=SQLite)
 
-> **Note :** Ce dashboard a été conçu avec une approche "Data Engineer", privilégiant la fluidité, la scalabilité et l'ergonomie utilisateur.
+## 📖 Vision du Projet
+Aujourd'hui, les entreprises accumulent des données sans toujours savoir comment les faire parler. Ce projet résout le problème du **"Silence des Données"** en proposant une interface décisionnelle qui ne se contente pas de rapporter le passé, mais simule l'avenir.
 
----
-
-## 📸 Aperçu de l'Interface
-
-
-![Dashboard Main View](Lien_vers_ta_capture_1)
-*Figure 1 : Vue d'ensemble des indicateurs clés et graphiques de performance.*
+**L'objectif :** Offrir aux décideurs un outil de pilotage en temps réel pour optimiser les revenus et valider les stratégies de prix.
 
 ---
 
 ## 🚀 Fonctionnalités Clés
 
-### 1. Analyse de Données Massives
-* **Architecture SQL** : Utilisation de SQLAlchemy pour interroger une base de données de 700k+ lignes sans latence.
-* **Moteur de Filtrage** : Filtres dynamiques par date, catégorie et produit avec mise à jour instantanée des KPI.
+### 1. Dashboard de Pilotage (Le Présent)
+* **KPIs Dynamiques :** Suivi en temps réel du Chiffre d'Affaires, du Panier Moyen et du Volume de Ventes.
+* **Trajectoire de Croissance :** Comparaison visuelle des performances mensuelles d'une année sur l'autre.
+* **Analyse de Gamme :** Identification instantanée des Best-Sellers et de la répartition par catégorie.
 
-### 2. Module d'IA & Recommandations
-* **Détection de Cycles** : Identification automatique des pics de croissance et des zones de vigilance (points critiques).
-* **Insights Prescriptifs** : Génération de conseils marketing basés sur les tendances historiques.
+### 2. Explorateur de Performance (Le Passé)
+* **Diagnostic Point-à-Point :** Comparaison précise entre deux dates spécifiques pour mesurer l'évolution de la performance.
+* **Tri Intelligent :** Classement automatique des catégories par rentabilité pour éliminer les efforts de lecture inutiles.
 
-### 3. Simulateur de Profit Stratégique
-* **Analyse de Sensibilité** : Curseur interactif pour simuler l'impact d'une variation de prix sur la marge nette globale.
-
-### 4. Reporting & Export
-* **Export CSV** : Système d'extraction des données filtrées pour des analyses externes approfondies.
+### 3. Simulateur d'Impact IA (Le Futur)
+* **Aide à la Décision :** Curseur interactif permettant de simuler des ajustements de prix.
+* **Analyse Prédictive :** L'IA évalue les risques (élasticité prix) et propose des recommandations stratégiques basées sur les variations simulées.
 
 ---
 
 ## 🛠️ Stack Technique
-
-| Technologie | Utilisation |
-| :--- | :--- |
-| **Python** | Langage principal du projet |
-| **Streamlit** | Framework pour l'interface utilisateur interactive |
-| **SQLAlchemy** | ORM pour une gestion robuste et scalable de la base SQL |
-| **Pandas** | Manipulation et nettoyage de données massives |
-| **Plotly** | Visualisations graphiques dynamiques |
-| **SQLite** | Stockage de données local optimisé |
+* **Frontend :** Streamlit (Interface interactive & CSS personnalisé).
+* **Data Processing :** Pandas (Nettoyage et agrégation).
+* **Visualisation :** Plotly Express (Graphiques dynamiques).
+* **Base de Données :** SQL / SQLAlchemy (Gestion des stocks et des ventes).
 
 ---
 
-## ⚙️ Installation et Utilisation
+## 📦 Installation et Utilisation
 
-### Prérequis
-* Python 3.10 ou plus
-* Un environnement virtuel (recommandé)
+1. **Cloner le projet** :
+   ```bash
+   git clone [https://github.com/Ibrah-git/Projet_IA_Sales_Intelligence](https://github.com/Ibrah-git/Projet_IA_Sales_Intelligence)
+   cd votre-repo
 
-### Étapes d'installation
-1. **Cloner le dépôt**: https://github.com/Ibrah-git/Projet_IA_Sales_Intelligence
-2. **Configurer l'environnement**:
-   python -m venv venv
-# Activation (Windows)
-.\venv\Scripts\activate
-# Activation (Mac/Linux)
-source venv/bin/activate
-3. **Installer les dépendances**: pip install -r requirements.txt
-   
+2. **Installer les dependances**:
+pip install -r requirements.txt
+
+3.**Lancer l'application**:
+streamlit run dash_final.py 
+
