@@ -161,15 +161,15 @@ with tab1:
     with c1:
         st.markdown("### 🏆 Top 10 Produits")
         top_10 = df_filtered.groupby('prod_name')['total'].sum().nlargest(10).reset_index().sort_values('total')
-        fig_p = px.bar(top_10, x='total', y='prod_name', orientation='h', text_auto='.2s', color='total', color_continuous_scale="GnBu")
-        fig_p.update_layout(showlegend=False, height=300, margin=dict(t=10, b=0))
+        fig_p = px.bar(top_10, x='total', y='prod_name', orientation='h', text_auto='.2s', color='total', color_continuous_scale="Teal")
+        fig_p.update_layout(showlegend=False, height=300, margin=dict(t=10, b=0, l=0, r=0), coloraxis_showscale=False,xaxis=dict(showgrid=True, gridcolor='#E5E7EB', dtick=None),yaxis=dict(showgrid=False))
         st.plotly_chart(fig_p, use_container_width=True)
     with c2:
         st.markdown("### 📦 Le Chiffre d'Affaires/Catégorie")
         cat_dist = df_filtered.groupby('cat_name')['total'].sum().reset_index()
-        fig_pie = px.pie(cat_dist, values='total', names='cat_name', hole=0.5, color_discrete_sequence=px.colors.qualitative.Pastel)
-        fig_pie.update_traces(textinfo='label+percent', textposition='outside')
-        fig_pie.update_layout(height=300, margin=dict(t=10, b=0))
+        fig_pie = px.pie(cat_dist, values='total', names='cat_name', hole=0.6, color_discrete_sequence=px.colors.qualitative.T10)
+        fig_pie.update_traces(textinfo='label+percent', textposition='outside',pull=[0.02]*len(cat_dist),insidetextorientation='radial',marker=dict(line=dict(color='#FFFFFF',width=2)))
+        fig_pie.update_layout(height=300, margin=dict(t=30, b=30, l=0, r=0),showlegend=False)
         st.plotly_chart(fig_pie, use_container_width=True)
 
     # RECOMMANDATION IA (RESTAURÉE COMME AVANT)
